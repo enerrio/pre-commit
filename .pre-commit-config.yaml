@@ -1,0 +1,27 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+    -   id: check-yaml
+    -   id: end-of-file-fixer
+        # Exclude the fixed-width data file — it must not end with a newline
+        exclude: '^data/fixed_width_records\.txt$'
+    -   id: trailing-whitespace
+    -   id: mixed-line-ending
+        # Hook-specific arg: enforce Unix-style (LF) line endings
+        args: ['--fix=lf']
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.0
+    hooks:
+      - id: ruff
+      - id: ruff-format
+  # Custom local hook — see hooks/llm_check.py
+  - repo: local
+    hooks:
+      - id: llm-check
+        name: llm-check
+        entry: python hooks/llm_check.py
+        language: system
+        always_run: true
+        pass_filenames: false
+        verbose: true
