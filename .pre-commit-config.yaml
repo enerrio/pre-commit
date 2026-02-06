@@ -21,7 +21,8 @@ repos:
       - id: llm-check
         name: llm-check
         entry: python hooks/llm_check.py
-        language: system
+        language: python
+        additional_dependencies: ['anthropic>=0.39.0']
         always_run: true
         pass_filenames: false
         verbose: true

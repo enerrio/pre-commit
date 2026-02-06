@@ -8,9 +8,14 @@ A minimal Python project that demonstrates [pre-commit](https://pre-commit.com) 
 
 ## Setup
 
+This project uses [uv](https://docs.astral.sh/uv/) for dependency management.
+
 ```bash
-pip install pre-commit anthropic
-pre-commit install
+# Sync dependencies
+uv sync
+
+# Install pre-commit hooks (anthropic library will be auto-installed by pre-commit)
+uv run pre-commit install
 ```
 
 ## Custom hook: llm-check
