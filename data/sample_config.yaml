@@ -1,0 +1,7 @@
+---
+YAML: YAML Ain't Markup Language
+
+Params:
+- mapping:
+  - key: val
+  - key2: val2
