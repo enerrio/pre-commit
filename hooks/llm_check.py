@@ -15,7 +15,8 @@ try:
     import anthropic
 except ImportError:
     print(
-        "llm-check: 'anthropic' package not installed. Install with: pip install anthropic"
+        "llm-check: 'anthropic' package not found. "
+        "Run 'pre-commit install' to set up the hook environment."
     )
     sys.exit(1)
 
