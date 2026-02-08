@@ -1,6 +1,6 @@
 # Pre-Commit Demo
 
-This repo is a companion piece to the blog post "The importance of pre-commit" on bearblog.
+This repo is a companion piece to the blog post [Why Pre-Commit Hooks Are Essential (Even If You Hate Them At First)](https://enerrio.bearblog.dev/pre-commit/) on bearblog.
 
 ## What's this project about?
 
@@ -34,6 +34,6 @@ If the key is not set the hook will skip gracefully.
 
 The `.pre-commit-config.yaml` demonstrates several useful patterns:
 
-- **`exclude`** on `end-of-file-fixer` — the fixed-width data file in `data/` must not have a trailing newline added
-- **`args`** on `mixed-line-ending` — passes `--fix=lf` to enforce Unix-style line endings
-- **`repo: local`** — defines the `llm-check` hook as a local script rather than pulling from a remote repo
+- **`exclude`** on `end-of-file-fixer` - the fixed-width data file in `data/` must not have a trailing newline added
+- **`args`** on `mixed-line-ending` - passes `--fix=lf` to enforce Unix-style line endings
+- **`repo: local`** - defines the `llm-check` hook as a local script rather than pulling from a remote repo
